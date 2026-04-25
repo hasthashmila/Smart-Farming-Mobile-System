@@ -1,0 +1,46 @@
+# Misc
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# IntelliJ related
+.idea/
+*.iml
+
+# VS Code related
+.vscode/
+
+# Generated plugin registrant
+.generated/
+
+# iOS
+Pods/
+DerivedData/
+
+# Android
+**/local.properties
+**/app/*.iml
+**/app/build/
+**/captures/
+
+# MacOS
+*.xcworkspace
+
+# Windows
+*.vcxproj*
+*.sln
+
+# Linux
+**/linux/*.o
+**/linux/*.so
